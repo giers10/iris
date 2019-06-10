@@ -43,17 +43,24 @@ function loadScene(sceneURL, initOptions) {
     var ctxSettings = {};
     if (initOptions.useBkgTransp) ctxSettings.alpha = true;
     if (initOptions.preserveDrawBuf) ctxSettings.preserveDrawingBuffer = true;
+<<<<<<< HEAD
 /*
+=======
+
+>>>>>>> 83c2b9870597ee999f38d78b893a91a035ffe4af
     var preloader = initOptions.useCustomPreloader
             ? createCustomPreloader(initOptions.preloaderProgressCb,
             initOptions.preloaderEndCb)
             : new v3d.SimplePreloader({ container: 'container' });
+<<<<<<< HEAD
 */
     var preloader = new v3d.SimplePreloader({ container: 'container' });
     //preloader.background.style.opacity = 0;
     preloader.background.style.backgroundColor = 'black';
     preloader.background.style.textColor = 'white';
 
+=======
+>>>>>>> 83c2b9870597ee999f38d78b893a91a035ffe4af
 
     var app = new v3d.App('container', ctxSettings, preloader);
     if (initOptions.useBkgTransp) {

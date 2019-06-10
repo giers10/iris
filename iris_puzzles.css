@@ -25,6 +25,7 @@ body {
   z-index: -100;
 }
 
+<<<<<<< HEAD
 #curtain{
   position:absolute;
   top:0px;
@@ -36,6 +37,8 @@ body {
   height:100%;
 }
 
+=======
+>>>>>>> 83c2b9870597ee999f38d78b893a91a035ffe4af
 #video-bg{
   position: absolute;
   top: 0;

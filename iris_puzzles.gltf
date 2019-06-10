@@ -1064,7 +1064,11 @@
             "uri" : "human_female_specular.jpg"
         }, 
         {
+<<<<<<< HEAD
             "uri" : "env.jpg"
+=======
+            "uri" : "environment.hdr"
+>>>>>>> 83c2b9870597ee999f38d78b893a91a035ffe4af
         }
     ], 
     "materials" : [
@@ -1669,12 +1673,17 @@
                     "nodeGraph" : {
                         "edges" : [
                             {
+<<<<<<< HEAD
                                 "fromNode" : 3, 
+=======
+                                "fromNode" : 4, 
+>>>>>>> 83c2b9870597ee999f38d78b893a91a035ffe4af
                                 "fromOutput" : 0, 
                                 "toInput" : 0, 
                                 "toNode" : 0
                             }, 
                             {
+<<<<<<< HEAD
                                 "fromNode" : 2, 
                                 "fromOutput" : 0, 
                                 "toInput" : 7, 
@@ -1685,10 +1694,23 @@
                                 "fromOutput" : 0, 
                                 "toInput" : 1, 
                                 "toNode" : 6
+=======
+                                "fromNode" : 3, 
+                                "fromOutput" : 0, 
+                                "toInput" : 7, 
+                                "toNode" : 1
+                            }, 
+                            {
+                                "fromNode" : 5, 
+                                "fromOutput" : 0, 
+                                "toInput" : 1, 
+                                "toNode" : 7
+>>>>>>> 83c2b9870597ee999f38d78b893a91a035ffe4af
                             }, 
                             {
                                 "fromNode" : 7, 
                                 "fromOutput" : 0, 
+<<<<<<< HEAD
                                 "toInput" : 0, 
                                 "toNode" : 1
                             }, 
@@ -1703,6 +1725,22 @@
                                 "fromOutput" : 0, 
                                 "toInput" : 5, 
                                 "toNode" : 7
+=======
+                                "toInput" : 5, 
+                                "toNode" : 1
+                            }, 
+                            {
+                                "fromNode" : 1, 
+                                "fromOutput" : 0, 
+                                "toInput" : 0, 
+                                "toNode" : 2
+                            }, 
+                            {
+                                "fromNode" : 0, 
+                                "fromOutput" : 0, 
+                                "toInput" : 0, 
+                                "toNode" : 1
+>>>>>>> 83c2b9870597ee999f38d78b893a91a035ffe4af
                             }
                         ], 
                         "nodes" : [
@@ -1725,6 +1763,77 @@
                             {
                                 "inputs" : [
                                     [
+<<<<<<< HEAD
+=======
+                                        0.800000011920929, 
+                                        0.800000011920929, 
+                                        0.800000011920929, 
+                                        1.0
+                                    ], 
+                                    0.0, 
+                                    [
+                                        1.0, 
+                                        0.20000000298023224, 
+                                        0.10000000149011612
+                                    ], 
+                                    [
+                                        0.800000011920929, 
+                                        0.800000011920929, 
+                                        0.800000011920929, 
+                                        1.0
+                                    ], 
+                                    0.0, 
+                                    0.00909090880304575, 
+                                    0.0, 
+                                    0.5, 
+                                    0.0, 
+                                    0.0, 
+                                    0.0, 
+                                    0.5, 
+                                    0.0, 
+                                    0.029999999329447746, 
+                                    1.4500000476837158, 
+                                    0.0, 
+                                    0.0, 
+                                    [
+                                        0.0, 
+                                        0.0, 
+                                        0.0, 
+                                        1.0
+                                    ], 
+                                    1.0, 
+                                    [
+                                        0.0, 
+                                        0.0, 
+                                        0.0
+                                    ], 
+                                    [
+                                        0.0, 
+                                        0.0, 
+                                        0.0
+                                    ], 
+                                    [
+                                        0.0, 
+                                        0.0, 
+                                        0.0
+                                    ]
+                                ], 
+                                "is_active_output" : false, 
+                                "name" : "Principled BSDF", 
+                                "outputs" : [
+                                    [
+                                        0, 
+                                        0, 
+                                        0, 
+                                        0
+                                    ]
+                                ], 
+                                "type" : "BSDF_PRINCIPLED"
+                            }, 
+                            {
+                                "inputs" : [
+                                    [
+>>>>>>> 83c2b9870597ee999f38d78b893a91a035ffe4af
                                         0, 
                                         0, 
                                         0, 
@@ -1848,6 +1957,7 @@
                                 ], 
                                 "type" : "MATH", 
                                 "useClamp" : false
+<<<<<<< HEAD
                             }, 
                             {
                                 "inputs" : [
@@ -1916,6 +2026,8 @@
                                     ]
                                 ], 
                                 "type" : "BSDF_PRINCIPLED"
+=======
+>>>>>>> 83c2b9870597ee999f38d78b893a91a035ffe4af
                             }
                         ]
                     }
@@ -1935,6 +2047,15 @@
                                 "toNode" : 1
                             }, 
                             {
+<<<<<<< HEAD
+=======
+                                "fromNode" : 4, 
+                                "fromOutput" : 0, 
+                                "toInput" : 1, 
+                                "toNode" : 2
+                            }, 
+                            {
+>>>>>>> 83c2b9870597ee999f38d78b893a91a035ffe4af
                                 "fromNode" : 3, 
                                 "fromOutput" : 0, 
                                 "toInput" : 0, 
@@ -1945,12 +2066,15 @@
                                 "fromOutput" : 0, 
                                 "toInput" : 0, 
                                 "toNode" : 0
+<<<<<<< HEAD
                             }, 
                             {
                                 "fromNode" : 4, 
                                 "fromOutput" : 0, 
                                 "toInput" : 1, 
                                 "toNode" : 2
+=======
+>>>>>>> 83c2b9870597ee999f38d78b893a91a035ffe4af
                             }
                         ], 
                         "nodes" : [
@@ -2572,10 +2696,17 @@
         {
             "extensions" : {
                 "S8S_v3d_texture_data" : {
+<<<<<<< HEAD
                     "colorSpace" : "srgb"
                 }
             }, 
             "name" : "env.jpg", 
+=======
+                    "colorSpace" : "linear"
+                }
+            }, 
+            "name" : "environment.hdr", 
+>>>>>>> 83c2b9870597ee999f38d78b893a91a035ffe4af
             "sampler" : 0, 
             "source" : 4
         }
